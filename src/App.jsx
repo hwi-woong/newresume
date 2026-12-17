@@ -41,7 +41,7 @@ const WORK_EXPERIENCE = [
     ],
   },
   {
-    date: '2022.04 — 2022.12',
+    date: '2022.04 — 2023.02',
     company: '두산베어스',
     role: '대학생 마케터',
     tag: 'Activity',
@@ -72,7 +72,7 @@ const ACTIVITIES = [
     ],
   },
   {
-    date: '2023.09 — 2024.01',
+    date: '2023.09 — 2024.02',
     company: 'Tave',
     role: 'OTT 리뷰 플랫폼 프론트엔드 개발',
     tag: 'IT 연합동아리',
@@ -152,7 +152,7 @@ const PROJECTS = [
   },
   {
     id: 'ott',
-    period: '2023.11 — 2024.01',
+    period: '2023.11 — 2024.02',
     tags: ['기획', '프론트개발'],
     title: 'OTT 리뷰 플랫폼 Ottify',
     notionUrl: 'https://app.notion.com/p/1795e3b6a71c81a29718f31c3c5fad19',
